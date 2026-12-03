@@ -1,0 +1,82 @@
+# The site's themes. Keys are the site's URLs (/letters/theme/<key>): keep them exactly.
+# Each letter gets one main theme and an optional second. The agent only proposes; the reviewer confirms.
+# Plain text on purpose, like letters-rules.yaml. Theme proposals record this file's version.
+
+instructions: >-
+  Which theme is this letter MAINLY about? Choose by what the letter is mostly about, not by who it is written to:
+  writing to a friend or a relative is not enough on its own for Friendship or Family. The theme the letter was found
+  under, if given, is only a hint.
+
+themes:
+  - key: love
+    label: Love and marriage
+    what: Letters between two people who love each other, written while courting, engaged or married, about their feelings for each other or their life together.
+    not: Letters between spouses that are mainly about something else, such as a battle or a shopping list.
+  - key: family
+    label: Family
+    what: Letters about parents, children, brothers and sisters and the rest of a family, whether written to a relative or about them.
+    not: Letters to a relative that are mainly about something else, such as notes on a niece's novel.
+  - key: friendship
+    label: Friendship
+    what: Letters in which the friendship itself is the subject, such as missing someone, inviting them, making up, advising them, or growing old together.
+    not: Letters to a friend that are mainly news about something else (politics, travel, a book).
+  - key: grief
+    label: Grief and loss
+    what: Letters written after a death, by the person grieving or to them.
+    not: Letters that only mention a death in passing, and letters of religious consolation with no real grief in them.
+  - key: being-ill
+    label: Illness
+    what: Letters about being sick, in pain, or caring for someone who is, told by the people living through it.
+    not: Letters where illness is only an excuse for writing late.
+  - key: doubt-and-faith
+    label: Doubt and faith
+    what: A personal struggle with belief, such as the writer's own doubt, a crisis, losing faith or holding on to it.
+    not: Letters that are merely religious in their language or give pious advice with no struggle in them, and church business.
+  - key: far-from-home
+    label: Far from home
+    what: Letters from people living or traveling somewhere else, such as exile, emigration, a long journey, life abroad, homesickness.
+    not: Soldiers' letters from a campaign (War), and travel writing meant for publication.
+  - key: war
+    label: War
+    what: Letters written in or about a war, siege, battle or rebellion, by soldiers, nurses, or people at home living through it.
+    not: Letters that only mention a war in passing.
+  - key: public-life
+    label: Politics and public life
+    what: Private letters about government, law, trials, elections, church affairs, and causes such as ending slavery or women's rights.
+    not: Speeches, open letters and pamphlets addressed to the public.
+  - key: work-and-money
+    label: Work and money
+    what: Letters about earning a living, such as asking for a job, a commission or a loan, being broke, paying debts, running a shop or an estate.
+    not: Letters about the work of writing, art or science itself.
+  - key: making-something
+    label: Writing, art and music
+    what: Writers, painters, architects and musicians on their own work or someone else's, such as drafts, reviews, ambition, practice, praise.
+    not: Literary essays or prefaces written for publication.
+  - key: science
+    label: Science and discovery
+    what: Letters about finding things out, such as experiments, inventions, medicine, the stars, plants and animals studied.
+    not: Technical reports with no person in them.
+  - key: everyday-life
+    label: Everyday life
+    what: Letters about ordinary days, such as meals, houses, servants, neighbors, weather, errands and gossip.
+    not: Letters where a day's news is only the wrapping for a bigger subject.
+  - key: funny
+    label: Funny letters
+    what: Letters written to make the reader laugh, or that tell a comic story. Usually a second theme.
+    not: Jokes that mock someone for who they are.
+  - key: nature
+    label: Nature and animals
+    what: Letters in which animals or the natural world are the subject, such as pets, farm animals, gardens, harvests, landscapes, the weather and the seasons as the writer lived them.
+    not: Studying nature as science (Science and discovery), and a dog or a garden mentioned in passing.
+
+# Second theme only, never main. Asked as its own yes/no question.
+prison:
+  key: prison
+  label: Letters from prison
+  question: Was this letter written by someone held in prison or captivity, including while waiting for trial or execution?
+  yes: Yes, the writer was held in prison or captivity when writing.
+  no: No. Letters about someone else's arrest, letters to prisoners, and exile do not count.
+
+# Every letter given Nature and animals is read against this out rule (letters-rules.yaml): a letter whose chance
+# of breaking it is at or over settings.outAsk does not get the theme.
+natureCheck: animal_cruelty

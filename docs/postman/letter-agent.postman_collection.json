@@ -1,0 +1,451 @@
+{
+  "info": {
+    "name": "Letter approval agent",
+    "description": "The letter approval agent API. Start the server with `npm start` (port 4006). The \"Start → queue → resume\" folder walks one human-in-the-loop question: run it top to bottom.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "base",
+      "value": "http://localhost:4006"
+    },
+    {
+      "key": "runId",
+      "value": ""
+    },
+    {
+      "key": "threadId",
+      "value": ""
+    },
+    {
+      "key": "interruptId",
+      "value": ""
+    },
+    {
+      "key": "trialId",
+      "value": ""
+    }
+  ],
+  "item": [
+    {
+      "name": "Start → queue → resume",
+      "item": [
+        {
+          "name": "Start a small letter batch",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('202', () => pm.response.to.have.status(202));",
+                  "pm.collectionVariables.set('runId', pm.response.json().runId);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"kind\": \"letters\",\n  \"limit\": 3\n}"
+            },
+            "url": {
+              "raw": "{{base}}/api/runs",
+              "host": [
+                "{{base}}"
+              ],
+              "path": [
+                "api",
+                "runs"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Batch progress",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('has progress', () => pm.expect(pm.response.json()).to.have.property('done'));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base}}/api/runs/{{runId}}",
+              "host": [
+                "{{base}}"
+              ],
+              "path": [
+                "api",
+                "runs",
+                "{{runId}}"
+              ]
+            }
+          }
+        },
+        {
+          "name": "What is waiting on me",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const q = pm.response.json();",
+                  "pm.test('a list', () => pm.expect(q).to.be.an('array'));",
+                  "if (q.length) { pm.collectionVariables.set('threadId', q[0].threadId); pm.collectionVariables.set('interruptId', q[0].interruptId); }"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base}}/api/queue",
+              "host": [
+                "{{base}}"
+              ],
+              "path": [
+                "api",
+                "queue"
+              ]
+            }
+          }
+        },
+        {
+          "name": "One thread and its card",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('200', () => pm.response.to.have.status(200));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base}}/api/threads/{{threadId}}",
+              "host": [
+                "{{base}}"
+              ],
+              "path": [
+                "api",
+                "threads",
+                "{{threadId}}"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Answer it (Command resume)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('200', () => pm.response.to.have.status(200));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"interruptId\": \"{{interruptId}}\",\n  \"answer\": {\n    \"action\": \"hold\",\n    \"reason\": \"checking from Postman\"\n  }\n}"
+            },
+            "url": {
+              "raw": "{{base}}/api/threads/{{threadId}}/resume",
+              "host": [
+                "{{base}}"
+              ],
+              "path": [
+                "api",
+                "threads",
+                "{{threadId}}",
+                "resume"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Answer it again (409)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('409 Already answered', () => pm.response.to.have.status(409));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"interruptId\": \"{{interruptId}}\",\n  \"answer\": {\n    \"action\": \"hold\"\n  }\n}"
+            },
+            "url": {
+              "raw": "{{base}}/api/threads/{{threadId}}/resume",
+              "host": [
+                "{{base}}"
+              ],
+              "path": [
+                "api",
+                "threads",
+                "{{threadId}}",
+                "resume"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Start the writer run",
+      "event": [],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"kind\": \"writers\"\n}"
+        },
+        "url": {
+          "raw": "{{base}}/api/runs",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "api",
+            "runs"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Rule a writer (resume)",
+      "event": [],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"interruptId\": \"{{interruptId}}\",\n  \"answer\": {\n    \"ruling\": \"fine\",\n    \"reason\": \"\"\n  }\n}"
+        },
+        "url": {
+          "raw": "{{base}}/api/threads/{{threadId}}/resume",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "api",
+            "threads",
+            "{{threadId}}",
+            "resume"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Decided letters (by lane)",
+      "event": [],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base}}/api/decided?lane=reject",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "api",
+            "decided"
+          ],
+          "query": [
+            {
+              "key": "lane",
+              "value": "reject"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Run the picking step",
+      "event": [],
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "{{base}}/api/pick",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "api",
+            "pick"
+          ]
+        }
+      }
+    },
+    {
+      "name": "The bench",
+      "event": [],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base}}/api/bench",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "api",
+            "bench"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Start a trial (tuning half)",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.collectionVariables.set('trialId', pm.response.json().trialId);"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"half\": \"tuning\"\n}"
+        },
+        "url": {
+          "raw": "{{base}}/api/trial",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "api",
+            "trial"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Trial report",
+      "event": [],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base}}/api/trial/{{trialId}}",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "api",
+            "trial",
+            "{{trialId}}"
+          ]
+        }
+      }
+    },
+    {
+      "name": "A wrong answer (400)",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('400', () => pm.response.to.have.status(400));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"interruptId\": \"{{interruptId}}\",\n  \"answer\": {\n    \"action\": \"publish\"\n  }\n}"
+        },
+        "url": {
+          "raw": "{{base}}/api/threads/{{threadId}}/resume",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "api",
+            "threads",
+            "{{threadId}}",
+            "resume"
+          ]
+        }
+      }
+    }
+  ]
+}

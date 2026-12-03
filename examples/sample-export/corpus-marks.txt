@@ -1,0 +1,3 @@
+# Example marks for the demo (not real reviewer marks)
+a  cand_5a00000000000003 | Charlotte Brontë to her father, Patrick Brontë, August 10th, 1850 | reason: example mark | entry: typed | marked_at_ms: 3
+a  cand_5a00000000000008 | Charles Dickens to Washington Irving, March 21, 1842, Washington | reason: example mark | entry: typed | marked_at_ms: 8

@@ -1,0 +1,170 @@
+[
+ {
+  "letter_id": "5a00000000000001",
+  "review_status": "ingested",
+  "source_kind": "sample",
+  "author_key": "robert-louis-stevenson",
+  "author_name_as_found": "Robert Louis Stevenson",
+  "author_death_year": 1894,
+  "recipient": "his mother",
+  "date_as_found": "September 1868",
+  "word_count": 473,
+  "source_edition": "The Letters of Robert Louis Stevenson to His Family and Friends, Methuen and Co., 1906",
+  "edition_fact": {
+   "year": 1906,
+   "title": "The Letters of Robert Louis Stevenson to His Family and Friends",
+   "source_url": "https://www.gutenberg.org/cache/epub/622/pg622.txt"
+  },
+  "near_duplicate_of": null,
+  "near_duplicate_kind": null,
+  "page": null,
+  "what_happens": null
+ },
+ {
+  "letter_id": "5a00000000000002",
+  "review_status": "ingested",
+  "source_kind": "sample",
+  "author_key": "henry-david-thoreau",
+  "author_name_as_found": "Henry David Thoreau",
+  "author_death_year": 1862,
+  "recipient": "Harrison Blake",
+  "date_as_found": "August 10, 1849",
+  "word_count": 192,
+  "source_edition": "Familiar Letters, Houghton Mifflin and Company, 1906",
+  "edition_fact": {
+   "year": 1906,
+   "title": "Familiar Letters",
+   "source_url": "https://www.gutenberg.org/cache/epub/43523/pg43523.txt"
+  },
+  "near_duplicate_of": null,
+  "near_duplicate_kind": null,
+  "page": null,
+  "what_happens": null
+ },
+ {
+  "letter_id": "5a00000000000003",
+  "review_status": "approved",
+  "source_kind": "sample",
+  "author_key": "charlotte-bronte",
+  "author_name_as_found": "Charlotte Brontë",
+  "author_death_year": 1855,
+  "recipient": "her father, Patrick Brontë",
+  "date_as_found": "August 10th, 1850",
+  "word_count": 164,
+  "source_edition": "Charlotte Brontë and Her Circle, Hodder and Stoughton, 1896",
+  "edition_fact": {
+   "year": 1896,
+   "title": "Charlotte Brontë and Her Circle",
+   "source_url": "https://www.gutenberg.org/cache/epub/19011/pg19011.txt"
+  },
+  "near_duplicate_of": null,
+  "near_duplicate_kind": null,
+  "page": null,
+  "what_happens": null
+ },
+ {
+  "letter_id": "5a00000000000004",
+  "review_status": "ingested",
+  "source_kind": "sample",
+  "author_key": "charlotte-bronte",
+  "author_name_as_found": "Charlotte Brontë",
+  "author_death_year": 1855,
+  "recipient": "Ellen Nussey",
+  "date_as_found": "January 1st, 1833",
+  "word_count": 440,
+  "source_edition": "Charlotte Brontë and Her Circle, Hodder and Stoughton, 1896",
+  "edition_fact": {
+   "year": 1896,
+   "title": "Charlotte Brontë and Her Circle",
+   "source_url": "https://www.gutenberg.org/cache/epub/19011/pg19011.txt"
+  },
+  "near_duplicate_of": null,
+  "near_duplicate_kind": null,
+  "page": null,
+  "what_happens": null
+ },
+ {
+  "letter_id": "5a00000000000005",
+  "review_status": "ingested",
+  "source_kind": "sample",
+  "author_key": "louisa-may-alcott",
+  "author_name_as_found": "Louisa May Alcott",
+  "author_death_year": 1888,
+  "recipient": "Thomas Niles, her publisher",
+  "date_as_found": "June 23, 1883",
+  "word_count": 190,
+  "source_edition": "Louisa May Alcott: Her Life, Letters, and Journals, Little, Brown, and Company, 1898",
+  "edition_fact": {
+   "year": 1898,
+   "title": "Louisa May Alcott: Her Life, Letters, and Journals",
+   "source_url": "https://www.gutenberg.org/files/38049/38049-h/38049-h.htm"
+  },
+  "near_duplicate_of": null,
+  "near_duplicate_kind": null,
+  "page": null,
+  "what_happens": null
+ },
+ {
+  "letter_id": "5a00000000000006",
+  "review_status": "ingested",
+  "source_kind": "sample",
+  "author_key": "abigail-adams",
+  "author_name_as_found": "Abigail Adams",
+  "author_death_year": 1818,
+  "recipient": "John Adams",
+  "date_as_found": "Braintree, 15 August, 1774.",
+  "word_count": 460,
+  "source_edition": "Familiar Letters of John Adams and His Wife Abigail Adams, During the Revolution. With a Memoir of Mrs. Adams., Hurd and Houghton, 1876",
+  "edition_fact": {
+   "year": 1876,
+   "title": "Familiar Letters of John Adams and His Wife Abigail Adams, During the Revolution. With a Memoir of Mrs. Adams.",
+   "source_url": "https://gutenberg.org/files/34123/34123-h/34123-h.htm"
+  },
+  "near_duplicate_of": null,
+  "near_duplicate_kind": null,
+  "page": null,
+  "what_happens": null
+ },
+ {
+  "letter_id": "5a00000000000007",
+  "review_status": "ingested",
+  "source_kind": "sample",
+  "author_key": "edward-fitzgerald",
+  "author_name_as_found": "Edward FitzGerald",
+  "author_death_year": 1883,
+  "recipient": "Frederic Tennyson",
+  "date_as_found": "April 10, 1839",
+  "word_count": 542,
+  "source_edition": "Letters of Edward FitzGerald, Macmillan and Co., 1901",
+  "edition_fact": {
+   "year": 1901,
+   "title": "Letters of Edward FitzGerald",
+   "source_url": "https://www.gutenberg.org/cache/epub/20452/pg20452.txt"
+  },
+  "near_duplicate_of": null,
+  "near_duplicate_kind": null,
+  "page": null,
+  "what_happens": null
+ },
+ {
+  "letter_id": "5a00000000000008",
+  "review_status": "approved",
+  "source_kind": "sample",
+  "author_key": "charles-dickens",
+  "author_name_as_found": "Charles Dickens",
+  "author_death_year": 1870,
+  "recipient": "Washington Irving",
+  "date_as_found": "March 21, 1842, Washington",
+  "word_count": 192,
+  "source_edition": "Printed edition, Chapman and Hall, Limited, 1882",
+  "edition_fact": {
+   "year": 1882,
+   "title": "The Letters of Charles Dickens (Chapman and Hall, 1882)",
+   "source_url": "https://www.gutenberg.org/cache/epub/25854/pg25854.txt"
+  },
+  "near_duplicate_of": null,
+  "near_duplicate_kind": null,
+  "page": null,
+  "what_happens": null
+ }
+]

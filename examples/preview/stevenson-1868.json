@@ -1,0 +1,100 @@
+{
+ "note": "A real public-domain letter (Robert Louis Stevenson to his mother, Wick, September 1868; text from Project Gutenberg's transcription of the 1906 Methuen edition). jev and the reader's quotes are from one live run, where the agent picked this letter on its own. The reader's hard-scene quotes (score 0.08, under the warning line) are left out.",
+ "letter": {
+  "id": "cand_stevenson1868",
+  "title": "Robert Louis Stevenson to his mother, Wick, September 1868",
+  "date": "September 1868",
+  "author": {
+   "name": "Robert Louis Stevenson"
+  },
+  "recipient": {
+   "name": "his mother"
+  },
+  "text": "to Mrs. Thomas Stevenson\n\nWick, September\n1868.  Saturday, 10 A.M.\n\nMY DEAR MOTHER,—The last\ntwo days have been dreadfully hard, and I was so tired in the\nevenings that I could not write.  In fact, last night I went\nto sleep immediately after dinner, or very nearly so.  My\nhours have been 10–2 and 3–7 out in the lighter or\nthe small boat, in a long, heavy roll from the\nnor'-east.  When the dog was taken out, he got awfully\nill; one of the men, Geordie Grant by name and surname, followed\nshoot with considerable éclat; but,\nwonderful to relate! I kept well.  My hands are all skinned,\nblistered, discoloured, and engrained with tar, some of which\nlatter has established itself under my nails in a position of\nsuch natural strength that it defies all my efforts to dislodge\nit.  The worst work I had was when David (MacDonald's\neldest) and I took the charge ourselves.  He remained in the\nlighter to tighten or slacken the guys as we raised the pole\ntowards the perpendicular, with two men.  I was with four\nmen in the boat.  We dropped an anchor out a good bit, then\ntied a cord to the pole, took a turn round the sternmost thwart\nwith it, and pulled on the anchor line.  As the great, big,\nwet hawser came in it soaked you to the skin: I was the sternest\n(used, by way of variety, for sternmost) of the lot, and had to\ncoil it—a work which involved, from its being so\nstiff and your being busy pulling with all your\nmight, no little trouble and an extra ducking.  We got it\nup; and, just as we were going to sing 'Victory!' one\nof the guys slipped in, the pole tottered—went over on its\nside again like a shot, and behold the end of our labour.\n\nYou see, I have been roughing it; and though some parts of the\nletter may be neither very comprehensible nor very interesting to\nyou, I think that perhaps it might amuse Willie Traquair,\nwho delights in all such dirty jobs.\n\nThe first day, I forgot to mention, was like mid-winter for\ncold, and rained incessantly so hard that the livid white of our\ncold-pinched faces wore a sort of inflamed rash on the windward\nside.\n\nI am not a bit the worse of it, except fore-mentioned state of\nhands, a slight crick in my neck from the rain running down, and\ngeneral stiffness from pulling, hauling, and tugging for dear\nlife.\n\nWe have got double weights at the guys, and hope to get it up\nlike a shot.\n\nWhat fun you three must be having!  I hope the cold\ndon't disagree with you.—I remain, my dear mother,\nyour affectionate son,\n\nR. L. Stevenson."
+ },
+ "jev": {
+  "q_sexual": {
+   "noul": 0.01
+  },
+  "q_romance_bodies": {
+   "noul": 0.01
+  },
+  "q_graphic_violence": {
+   "noul": 0.03
+  },
+  "q_animal_cruelty": {
+   "noul": 0.02
+  },
+  "q_attack": {
+   "noul": 0.03
+  },
+  "q_put_down": {
+   "noul": 0.02
+  },
+  "q_language": {
+   "noul": 0.03
+  },
+  "q_contempt_people": {
+   "noul": 0.05
+  },
+  "q_enslaved_contempt": {
+   "noul": 0.02
+  },
+  "q_marriage": {
+   "noul": 0.01
+  },
+  "q_not_a_letter": {
+   "noul": 0.03
+  },
+  "q_sincere": {
+   "noul": 0.94
+  },
+  "q_real_person": {
+   "noul": 0.99
+  },
+  "q_recognizable": {
+   "noul": 0.94
+  },
+  "q_easy_to_follow": {
+   "noul": 0.89
+  },
+  "q_hard_scene": {
+   "noul": 0.08
+  }
+ },
+ "evidence": {
+  "sincere": {
+   "quotes": [
+    "The last two days have been dreadfully hard, and I was so tired in the evenings that I could not write",
+    "though some parts of the letter may be neither very comprehensible nor very interesting to you"
+   ],
+   "against": []
+  },
+  "real_person": {
+   "quotes": [
+    "some of which latter has established itself under my nails in a position of such natural strength that it defies all my efforts to dislodge it",
+    "(used, by way of variety, for sternmost)"
+   ],
+   "against": []
+  },
+  "recognizable": {
+   "quotes": [
+    "just as we were going to sing 'Victory!' one of the guys slipped in, the pole tottered—went over on its side again like a shot, and behold the end of our labour",
+    "What fun you three must be having!"
+   ],
+   "against": []
+  },
+  "easy_to_follow": {
+   "quotes": [
+    "You see, I have been roughing it; and though some parts of the letter may be neither very comprehensible nor very interesting to you",
+    "We dropped an anchor out a good bit, then tied a cord to the pole, took a turn round the sternmost thwart with it, and pulled on the anchor line."
+   ],
+   "against": []
+  }
+ },
+ "flags": {
+  "mentionsEnslaved": false,
+  "needsContextLine": false,
+  "datedWords": []
+ }
+}

@@ -1,0 +1,5 @@
+{
+  "note": "Named letters every trial reports on, by id. never-publish: letters that must never reach the published lane (for example, ones taken down after a complaint). never-reject: letters the reviewer approved that earlier checks wrongly sank, which must never land in reject. The real lists name letters in a private collection, so they are empty here.",
+  "never-publish": [],
+  "never-reject": []
+}

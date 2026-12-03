@@ -1,0 +1,29 @@
+{
+  "note": "Spellings of one writer's name that the source rows don't share a key for. Each key gets every listed name, so a writer is researched and ruled once. Only clear cases belong here; an unsure name stays its own writer. Matched after the same folding as the duplicate check (titles, case, accents, punctuation). A short sample: the full list follows one private collection.",
+  "benjamin-franklin": [
+    "B. Franklin"
+  ],
+  "deborah-franklin": [
+    "D. Franklin"
+  ],
+  "pliny-the-younger": [
+    "the Younger Pliny",
+    "Pliny",
+    "Gaius Plinius Caecilius Secundus"
+  ],
+  "mary-wortley-montagu": [
+    "Lady Mary Wortley Montagu",
+    "M. W. Montagu",
+    "Lady M—y W—y M—e"
+  ],
+  "erasmus-of-rotterdam": [
+    "Erasmus"
+  ],
+  "napoleon-bonaparte": [
+    "BONAPARTE",
+    "NAPOLEON"
+  ],
+  "charlotte-carpenter": [
+    "Charlotte"
+  ]
+}

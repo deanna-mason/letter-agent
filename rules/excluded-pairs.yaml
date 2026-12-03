@@ -1,0 +1,11 @@
+# Sample list: two textbook examples, not the list a real deployment uses.
+# Excluded pairs are two people known to have been lovers while one of them was married to someone else.
+# The marriage rule says every letter between them is out, love letter or not, so the gate rejects these in code,
+# both directions, and Jev's marriage score can't let one through by chance (a score can drift from one read to
+# the next). Each side lists the keys the letters use for that person.
+# Add a pair whenever the reviewer rejects a letter under the marriage rule for known lovers.
+pairs:
+  - a: [horatio-nelson]
+    b: [emma-hamilton, lady-emma-hamilton]
+  - a: [lord-byron]
+    b: [countess-teresa-guiccioli, teresa-guiccioli]

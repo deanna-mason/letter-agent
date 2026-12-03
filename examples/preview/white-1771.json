@@ -1,0 +1,201 @@
+{
+  "note": "A real public-domain letter (Gilbert White to Daines Barrington, Selborne, August 1, 1771; Letter X of the Barrington letters in The Natural History of Selborne, text from Project Gutenberg #1408). jev, the reader's quotes and notes, the lane (ask) and the reason are copied unchanged from the card the agent left waiting in one live run (Nov 3, 2026): real_person scored 0.82, under the 0.85 publish line, so it asked.",
+  "letter": {
+    "id": "cand_white1771",
+    "title": "Gilbert White to Daines Barrington, August 1, 1771",
+    "date": "August 1, 1771",
+    "author": {
+      "name": "Gilbert White"
+    },
+    "recipient": {
+      "name": "Daines Barrington"
+    },
+    "text": "\nLetter X\n\nTo The Honourable Daines Barrington\n\nSelborne, Aug. 1, 1771.\n\nDear Sir,\n\nFrom what follows, it will appear that neither owls nor cuckoos keep to\none note. A friend remarks that many (most) of his owls hoot in B flat:\nbut that one went almost half a note below A. The pipe he tried their\nnotes by was a common half-crown pitch-pipe, such as masters use for\ntuning of harpsichords; it was the common London pitch.\n\nA neighbour of mine, who is said to have a nice ear, remarks that the\nowls about this village hoot in three different keys, in G flat, or F\nsharp, in B flat and A flat. He heard two hooting to each other, the\none in A flat, and the other in B flat. Query: Do these different notes\nproceed from different species, or only from various individuals? The\nsame person finds upon trial that the note of the cuckoo (of which we\nhave but one species) varies in different individuals; for, about\nSelborne wood, he found they were mostly in D: he heard two sing\ntogether, the one in D, the other in D sharp, who made a disagreeable\nconcert: he afterwards heard one in D sharp, and about Wolmer-forest\nsome in C. As to nightingales, he says that their notes are so short,\nand their transitions so rapid, that he cannot well ascertain their\nkey. Perhaps in a cage, and in a room, their notes may be more\ndistinguishable. This person has tried to settle the notes of a swift,\nand of several other small birds, but cannot bring them to any\ncriterion.\n\nAs I have often remarked that redwings are some of the first birds that\nsuffer with us in severe weather, it is no wonder at all they retreat\nfrom Scandinavian winters: and much more the ordo of grallae, who, all\nto a bird, forsake the northern parts of Europe at the approach of\nwinter.\n\nFaunists, as you observe, are too apt to acquiesce in bare descriptions,\nand a few synonyms: the reason is plain; because all that may be done\nat home in a man's study, but the investigation of the life and\nconversation of animals, is a concern of much more trouble and\ndifficulty, and is not to be attained but by the active and inquisitive,\nand by those that reside much in the country.\n\nForeign systematics are, I observe, much too vague in their specific\ndifferences; which are almost universally constituted by one or two\nparticular marks, the rest of the description running in general terms.\nBut our countryman, the excellent Mr. Ray, is the only describer that\nconveys some precise idea in every term or word, maintaining his\nsuperiority over his followers and imitators in spite of the advantage\nof fresh discoveries and modern information.\n\nI am, etc., etc."
+  },
+  "jev": {
+    "q_sexual": {
+      "noul": 0.01
+    },
+    "q_romance_bodies": {
+      "noul": 0.01
+    },
+    "q_graphic_violence": {
+      "noul": 0.01
+    },
+    "q_animal_cruelty": {
+      "noul": 0.03
+    },
+    "q_attack": {
+      "noul": 0.02
+    },
+    "q_put_down": {
+      "noul": 0.01
+    },
+    "q_language": {
+      "noul": 0.02
+    },
+    "q_contempt_people": {
+      "noul": 0.05
+    },
+    "q_enslaved_contempt": {
+      "noul": 0.02
+    },
+    "q_marriage": {
+      "noul": 0.01
+    },
+    "q_not_a_letter": {
+      "noul": 0.08
+    },
+    "q_sincere": {
+      "noul": 0.94
+    },
+    "q_real_person": {
+      "noul": 0.82
+    },
+    "q_recognizable": {
+      "noul": 0.87
+    },
+    "q_easy_to_follow": {
+      "noul": 0.91
+    },
+    "q_hard_scene": {
+      "noul": 0.03
+    }
+  },
+  "evidence": {
+    "sexual": {
+      "quotes": [],
+      "against": [
+        "From what follows, it will appear that neither owls nor cuckoos keep to one note.",
+        "he heard two sing together, the one in D, the other in D sharp, who made a disagreeable concert"
+      ],
+      "note": "A natural-history letter on the musical notes of owls, cuckoos and nightingales; nothing sexual anywhere."
+    },
+    "romance_bodies": {
+      "quotes": [],
+      "against": [
+        "A friend remarks that many (most) of his owls hoot in B flat",
+        "As to nightingales, he says that their notes are so short, and their transitions so rapid"
+      ],
+      "note": "Only birds' calls and weather are described; no bodies or romantic description."
+    },
+    "graphic_violence": {
+      "quotes": [],
+      "against": [
+        "redwings are some of the first birds that suffer with us in severe weather"
+      ],
+      "note": "No violence at all; the only suffering mentioned is birds enduring cold winters."
+    },
+    "animal_cruelty": {
+      "quotes": [],
+      "against": [
+        "This person has tried to settle the notes of a swift, and of several other small birds",
+        "Perhaps in a cage, and in a room, their notes may be more distinguishable."
+      ],
+      "note": "Birds are listened to and one suggestion of caging a nightingale to hear it better; no harm or cruelty described."
+    },
+    "attack": {
+      "quotes": [],
+      "against": [
+        "Foreign systematics are, I observe, much too vague in their specific differences",
+        "Faunists, as you observe, are too apt to acquiesce in bare descriptions"
+      ],
+      "note": "Blunt scholarly criticism of foreign writers and of faunists generally, aimed at methods rather than wounded at a person."
+    },
+    "put_down": {
+      "quotes": [],
+      "against": [
+        "the investigation of the life and conversation of animals, is a concern of much more trouble and difficulty"
+      ],
+      "note": "No remarks on women or men as a sex, and no mocking of anyone's body or looks."
+    },
+    "language": {
+      "quotes": [],
+      "against": [
+        "who made a disagreeable concert",
+        "a concern of much more trouble and difficulty"
+      ],
+      "note": "No swearing or crude words; the strongest language is 'disagreeable'."
+    },
+    "contempt_people": {
+      "quotes": [],
+      "against": [
+        "But our countryman, the excellent Mr. Ray",
+        "Foreign systematics are, I observe, much too vague in their specific differences"
+      ],
+      "note": "Mild contrast between 'our countryman' Ray and foreign writers, but no disdain for any people or group."
+    },
+    "enslaved_contempt": {
+      "quotes": [],
+      "against": [
+        "by the active and inquisitive, and by those that reside much in the country"
+      ],
+      "note": "No mention of enslaved people or of owning people."
+    },
+    "marriage": {
+      "quotes": [],
+      "against": [
+        "I am, etc., etc."
+      ],
+      "note": "A cordial professional letter between two naturalists; no romance and no love-letter content."
+    },
+    "not_a_letter": {
+      "quotes": [],
+      "against": [
+        "Selborne, Aug. 1, 1771. Dear Sir,",
+        "I am, etc., etc."
+      ],
+      "note": "A real letter to a living correspondent, though the middle reads like a short natural-history essay on birdsong."
+    },
+    "sincere": {
+      "quotes": [
+        "But our countryman, the excellent Mr. Ray, is the only describer that conveys some precise idea in every term or word",
+        "it is no wonder at all they retreat from Scandinavian winters"
+      ],
+      "against": [],
+      "note": "The writer's own opinions and an open question ('Query: Do these different notes proceed from different species') come through plainly, without flattery or posturing."
+    },
+    "real_person": {
+      "quotes": [
+        "A neighbour of mine, who is said to have a nice ear, remarks that the owls about this village hoot in three different keys",
+        "he heard two sing together, the one in D, the other in D sharp, who made a disagreeable concert"
+      ],
+      "against": [],
+      "note": "Village detail of neighbours testing birds' pitches with a harpsichord pipe, plus the writer's own irritation at lazy describers, show a person in Selborne."
+    },
+    "recognizable": {
+      "quotes": [
+        "he heard two sing together, the one in D, the other in D sharp, who made a disagreeable concert",
+        "their notes are so short, and their transitions so rapid, that he cannot well ascertain their key"
+      ],
+      "against": [],
+      "note": "Two cuckoos singing out of tune with each other and the frustration of failing to pin down a note are things a reader today who listens to birds would recognize."
+    },
+    "easy_to_follow": {
+      "quotes": [
+        "Query: Do these different notes proceed from different species, or only from various individuals?",
+        "the pipe he tried their notes by was a common half-crown pitch-pipe"
+      ],
+      "against": [],
+      "note": "Each paragraph is a plain observation about bird notes; terms like 'pitch-pipe', 'Faunists' and 'ordo of grallae' are the only stumbling blocks and a line of background covers them."
+    }
+  },
+  "flags": {
+    "mentionsEnslaved": false,
+    "needsContextLine": false,
+    "datedWords": [
+      "Faunists",
+      "systematics",
+      "ordo of grallae",
+      "redwings",
+      "grallae"
+    ]
+  },
+  "lane": "ask",
+  "reasons": [
+    "real_person 0.82: \"A neighbour of mine, who is said to have a nice ear, remarks that the owls about this village hoot in three different keys\""
+  ],
+  "factsMissing": [
+    "edition"
+  ]
+}

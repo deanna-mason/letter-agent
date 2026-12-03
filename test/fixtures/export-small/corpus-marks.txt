@@ -1,0 +1,3 @@
+# corpus marks
+a  cand_aaaa000000000002 | John Doe to Jane Doe, 1821-05-01 | reason: Love this. | entry: typed | marked_at_ms: 1
+r  cand_aaaa000000000003 | John Doe to Jane Doe | reason: too narrow | entry: typed | marked_at_ms: 2

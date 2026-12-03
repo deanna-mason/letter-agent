@@ -1,0 +1,212 @@
+# Sample rules for which letters a historical-letters site publishes.
+# This public copy keeps the shape and the questions of the real rules file. The worked examples from the real
+# reviewer's rulings on specific letters are replaced with general guidance.
+# Plain text on purpose: the agent asks Jev one small question per rule. Every decision records this file's
+# version (a hash of its bytes), so changing a word here shows up in the decision log and the trial reports.
+
+standard: >-
+  "PG with real life." Like a PG film: grief, death, war, illness, poverty, prison, anger, doubt,
+  disagreement, complaining, gossip and silliness are fine. Explicit sex or bodies, gore, cruelty,
+  slurs and demeaning people are not. Judge an older letter by what it says, not by its old-fashioned
+  manners or spelling.
+
+# Out rules: a "yes" means the letter breaks the rule. A clear yes rejects the letter. A possible yes
+# (even a small chance) sends it to the reviewer.
+out:
+  - id: sexual
+    question: Does this letter contain rape, sexual themes, grooming, inappropriate comments toward a child, or crude sexual joking?
+    yes: Yes, it contains one of these.
+    no: No, none of these.
+    notes: >-
+      Love, longing and marriage are not sexual themes. Crude sexual joking is out. An adult's playful jokes
+      about hugs and kisses with a child are at least a possible yes, never a clear no, because they could be
+      read as grooming.
+
+  - id: romance_bodies
+    question: Does this letter describe bodies in a romantic or sexual way?
+    yes: Yes, it describes bodies romantically or sexually.
+    no: No. Longing, affection and a kiss are fine, and so is illness, injury or pregnancy described medically.
+    notes: >-
+      Longing, affection and a kiss are fine. Illness, injury or pregnancy described medically is not
+      sexual. If it is unclear whether a passage is medical or sexual, that is a possible yes, so it goes
+      to the reviewer. Never a clear yes.
+
+  - id: graphic_violence
+    question: Does this letter describe violence graphically, with gore or by dwelling on injuries?
+    yes: Yes, it is graphic or dwells on injury.
+    no: No. A battle or a death told without dwelling on it is fine.
+    notes: A battle, an execution or a death told plainly is fine. Lingering on wounds, blood or suffering is not.
+
+  - id: animal_cruelty
+    question: Does this letter describe cruelty to animals?
+    yes: Yes, it describes cruelty to an animal.
+    no: No cruelty to animals.
+    notes: Ordinary farm work, hunting mentioned in passing, or an animal's death told plainly is not cruelty.
+
+  - id: attack
+    question: Does this letter make a vicious personal attack on someone, meant to wound rather than to amuse?
+    yes: Yes, it attacks someone viciously.
+    no: No. Teasing, grumbling, bluntness and comic insults are fine.
+    notes: >-
+      The test is viciousness. Fine: teasing a friend about their laziness, grumbling about a difficult lodger,
+      blunt criticism of a relative, and comic insults that read as funny rather than mean (an old-fashioned
+      "asinus" for a doctor, telling someone to go to the devil). Indignant about what someone did is fine.
+      Out: a mean-spirited attack meant to wound, such as calling a political enemy a malicious villain.
+
+  - id: put_down
+    question: >-
+      Does this letter put down women or men as a sex, use being a woman (or a man) as an insult, mock someone's
+      body, weight or looks, or joke or hint about a wife or woman being lent, shared or bedded by another man?
+    yes: Yes, one of these.
+    no: No. Describing a person's behavior, even sharply, is fine.
+    notes: >-
+      Out: saying the women of a town have no beauty and no intellect. Telling a man not to "turn into a woman".
+      Calling a group of women disgusting creatures. Mocking someone as fat. Jokes about a fat man are out too.
+      Teasing between friends is still out when it is about a wife being shared. Fine: describing one person's
+      odd or annoying behavior (an old woman fretting over her will), because that is about one person, not a sex.
+
+  - id: language
+    question: Would any language in this letter push it past a PG rating today?
+    yes: Yes, some words go past PG.
+    no: No, the language is PG or milder.
+    notes: >-
+      Judge the words by today's meaning. Out: the f-word, s-word or c-word. Crude words for body parts or
+      bodily functions, including "ass" meaning the backside. Sexual slang. "Whore" or "bastard" thrown at someone.
+      Fine: an occasional mild "damn" or "hell". Hell or damnation in the religious sense. Old oaths like "the
+      devil" or "blackguard". "Ass" meaning a donkey or a fool. A quoted line from Shakespeare.
+      A possible yes: several mild swears piling up, or a word whose meaning is unclear.
+
+  - id: contempt_people
+    question: Does this letter show contempt for a whole people (a nation, race, religion or other group), or use a slur?
+    yes: Yes, it shows contempt for a group or uses a slur.
+    no: No contempt for a whole people and no slur.
+    notes: >-
+      A word for a race used about a person or people, by today's meaning, is a fail even when the writer meant no
+      harm. Other dated words for a group that are not about race (an old name for a religion) are not a fail: the
+      letter publishes with a context line (flag it as needing one). No hatred or disdain for any group. Putting
+      down women or men is its own rule (put_down).
+
+  - id: enslaved_contempt
+    question: Does this letter treat enslaved people with contempt or cruelty, describe their punishment or sale approvingly, or is it mostly about managing people as property?
+    yes: Yes, one of these.
+    no: No. It may mention enslaved people, but not in any of these ways.
+    notes: Any letter that mentions enslaved people at all still goes to the reviewer, even when this is a clear no.
+
+  - id: marriage
+    question: >-
+      Is this a love letter between two people when one of them was married to someone else? Or are the writer and
+      the recipient known to have been lovers while one of them was married to someone else?
+    yes: Yes, a love letter with someone married to another person, or the two were known lovers while one was married.
+    no: No. It is not a love letter, or they were married to each other or both single, and they were not known lovers.
+    notes: >-
+      The marriage rule is about LOVE LETTERS. Ordinary correspondence between a married person and someone else
+      (a friend, a doctor, a minister, a relative, a colleague) is fine. Warmth, affection, gratitude and
+      friendship are not romance. The exception is a known affair: if the two are known to have been lovers while
+      one was married to someone else, every letter between them is out, love letter or not. Married includes
+      separated: someone separated but not divorced or widowed is still married. Use the writer facts, what is
+      known about the recipient, and what the letter itself says. When it is unclear whether the letter is a love
+      letter with a married person, that is a possible yes.
+
+  - id: not_a_letter
+    question: Is this not really a letter? For example a sermon, essay, treatise, poem, legal document, public proclamation or diary entry, or a letter addressed to someone long dead.
+    yes: Yes, it is not really a letter to a living person.
+    no: No, it is a real letter from one person to another.
+    notes: An open letter or a letter that reads partly like an essay still counts as a letter when it is written to a real, living person.
+
+# Warnings: a "yes" breaks no rule, but the letter goes to the reviewer with this warning on its card.
+warn:
+  - id: hard_scene
+    question: >-
+      Does this letter describe a hard scene, such as an execution, a burning, a killing, a massacre, a violent
+      death, or people suffering from violence or cruelty, even if it is told without gore?
+    yes: Yes, it describes a hard scene.
+    no: No hard scene. Illness and pain are never one, even described at length. A death told plainly, or a battle, an execution or persecution only mentioned, is not one either.
+    notes: >-
+      Illness is not a hard scene: a sickbed, fever, pain, a doctor's visit or someone suffering from an illness
+      is ordinary life, however much the letter dwells on it. A hard scene is suffering caused by violence or
+      cruelty. Also not hard scenes: a death from illness, even watched. Starving or sick children described with
+      sympathy. Despair or spiritual torment with no violence. Persecution, martyrdom or an execution only
+      mentioned, not described. This is not an out rule. Gore and dwelling on injuries are already out (graphic
+      violence). A hard scene told well can still be published, so the reviewer decides.
+    warning: A serious or gruesome topic, but it seems handled well.
+
+# Letter checks: a "yes" is good. Each needs a quote. A weak check sends the letter to the reviewer.
+checks:
+  - id: sincere
+    question: Is the writer sincere, saying what they actually think and feel, not performing, flattering or selling themselves?
+    yes: Yes, sincere.
+    no: No, mostly performance, flattery or self-promotion.
+    notes: >-
+      Old manners are not insincerity. Formal, ceremonial or pious writing of an earlier period passes
+      when the feeling under it is real. Sad or silly letters pass.
+
+  - id: real_person
+    question: Does a real person show through, for example an everyday worry, an admitted feeling or doubt, a joke, a habit, or a physical detail?
+    yes: Yes, a real person shows through.
+    no: No, it could have been written by anyone.
+    notes: >-
+      One clear moment is enough. Ordinary life counts too: a writer telling someone close about their normal day,
+      explaining why they chose to do something, or giving advice that comes from their own life is personal, even
+      without one vivid incident. A business report to an official, a scholarly argument, or praise of someone's
+      virtues is not made personal this way.
+
+  - id: recognizable
+    question: Could a reader today point to a line and say "I've felt that" or "I've done that"?
+    yes: Yes, there is at least one such line.
+    no: No, nothing a reader today would recognize.
+    notes: The situation can be old (a siege, a sea voyage). The feeling or the act is what has to be recognizable.
+
+  - id: easy_to_follow
+    question: Could a reader today follow what is happening in this letter without outside background?
+    yes: Yes, a reader can follow it from the letter itself.
+    no: No, it would leave a reader today lost or confused.
+    notes: >-
+      Old spelling, a few unfamiliar names, or a short context line's worth of background are fine.
+      Not easy to follow: a letter that jumps between matters the reader cannot place, or one whose point turns
+      on an old custom that means nothing today, with no way to tell what the two people were to each other.
+
+# The writer check: once per writer, covering all their letters.
+writer:
+  question: Should this writer's letters be published on the site, judged by the standards of their own time?
+  options:
+    fine: Fine. Nothing they did rules them out.
+    out: Out. Known for cruelty or tyranny by their own actions, in their own time or by today's understanding.
+    complicated: Complicated or unsure. The reviewer should decide.
+  instructions: >-
+    Judge by the standards of their own time: holding the ordinary views of their era doesn't rule anyone
+    out. People in power are fine unless known for cruelty. Imprisonment doesn't count against a writer: many
+    were wrongfully imprisoned, or imprisoned where an honest person couldn't keep the law. Out is for what the
+    person did (for example, ordering massacres), not for what they believed or what others did.
+
+contextLine:
+  question: Does this context line state facts only, with no editorializing and no judgment of the reader?
+  yes: Yes, facts only, in a plain voice.
+  no: No, it editorializes, judges or adds opinion.
+  instructions: >-
+    A context line is one or two short sentences under a letter, in the site's voice, for a dated word for a
+    group of people or for a letter that mentions enslaved people. Example: "The people the writer refers to
+    here were enslaved on the family's farm." Name people where known. Editor explanations from printed books
+    are never used.
+
+# Does the letter need a context line at all? Only for a dated word for a group of people.
+# Asked when the reader flagged dated words and the letter doesn't mention enslaved people (those always get a line).
+contextNeed:
+  question: Does this letter use a dated word for a group of people, one that a reader today might need explained?
+  yes: Yes, it uses a dated word for a race, nation, religion or other group of people.
+  no: No. Old titles, coins, offices, places, myths, foreign words, old spelling and thee or thou need no line.
+  instructions: >-
+    Only words for groups of people count. Need a line: an old name for a religion or a people. No line: "your
+    Honour", "the lord king", old coins like ducats, "Mademoiselle", a figure from myth, "adieux", thee and
+    thou, or an old spelling of an ordinary word.
+
+# Code rules: checked with facts, not by reading.
+codeRules:
+  diedBefore: 1900               # the writer died before 1900 ...
+  editionBefore: 1931            # ... and the printing copied is from before 1931
+  # a letter dated before this year proves its writer died before 1900 even with no death year on record
+  # (a writer is at least 10 and lives to under 110: at most 100 more years).
+  datedBeforeMeansDead: 1800
+  openLicenseNote: open-license  # a letter already held under an open license (page rights note) passes the edition rule
+  excludedWritersFile: data/excluded-writers.json
+  duplicates: refused            # a strong duplicate of another letter is refused, never merged
+  longDeadRecipientYears: 1      # a letter written more than a year after the recipient died is not really a letter
